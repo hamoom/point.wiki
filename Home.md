@@ -14,13 +14,13 @@ You can create a new point from a set of x and y coordinates.  An object, or by 
 
 ***
 
-**_point.new(object)_** or _**point.new(x,y)**_
+**point.new(object)** or **point.new(x,y)**
 
 Create a point based on object's coordinates or by manually inputting x,y.
 
 ***
 
-**_point.newFromAddition(object1, object2)_** or _**point.newFromAddition(x,y,x,y)**_
+**point.newFromAddition(object1, object2)** or **point.newFromAddition(x,y,x,y)**
 
 Create a point by adding two different object's coordinates or by adding two sets of x,y coordinates.
 
