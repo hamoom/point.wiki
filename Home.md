@@ -8,7 +8,7 @@ Grab `point.lua` from the `lib` folder into your project and include it.
 
 That's it!  Ready to go.
 
-## Initialization.
+## Creating A Point.
 
 You can create a new point from a set of x and y coordinates.  An object, or by adding two points, or two sets of coordinates together.
 
@@ -49,3 +49,62 @@ Create a point by dividing two different object's coordinates or by adding two s
 Create a point by dividing two different object's coordinates or by adding two sets of x,y coordinates.
 
 ***
+
+**point.newFromAng(angle)**
+
+Create a normalized point using an angle.
+
+***
+
+**point.newFromAngRad(radians)**
+
+Create a normalized point using an angle in radians.
+
+***
+
+## Mutating Functions
+(execute these on an existing point object)
+
+**yourPoint:setPosition(object)** or **yourPoint:setPosition(x,y)**
+
+Overwrites existing x,y coordinates using an object or x,y coordinates.
+
+***
+
+**yourPoint:add(object)** or **yourPoint:add(x,y)**
+
+Add to existing point using another object, or x,y coordinates.
+
+***
+
+
+**yourPoint:subtract(object)** or **yourPoint:subtract(x,y)**
+
+Subtract from existing point using another object, or x,y coordinates.
+
+***
+
+**yourPoint:multiply(object)** or **yourPoint:multiply(x,y)**
+
+Multiply existing point using another object, or x,y coordinates.
+
+***
+
+**yourPoint:divide(object)** or **yourPoint:divide(x,y)**
+
+Divide existing point using another object, or x,y coordinates.
+
+***
+
+**yourPoint:normalize()**
+
+Makes point normalized.  Useful for vector math.
+
+***
+
+**yourPoint:rounded()**
+
+Rounds x,y coordinates.
+
+***
+
