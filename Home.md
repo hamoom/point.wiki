@@ -108,3 +108,55 @@ Rounds x,y coordinates.
 
 ***
 
+## Return Values From Point Object
+
+**yourPoint:length()**
+
+Uses pythagorean theorem to get length of coordinates,
+
+***
+
+**yourPoint:distanceTo(object) or yourPoint:distanceTo(x,y)**
+
+Returns the distance between two points.  
+
+***
+
+**yourPoint:angle()**
+
+Returns the angle of a point.
+
+***
+
+**yourPoint:angleRad()**
+
+Returns the angle of a point in radians.
+
+***
+
+**yourPoint:getPosition()**
+
+Returns x,y position from a point. Example Usage: `object.x, object.y = yourPoint:getPosition()`
+
+***
+
+
+**yourPoint:getPositionRounded()**
+
+Returns rounded x,y position from a point. Example Usage: `object.x, object.y = yourPoint:getPositionRounded()`
+
+***
+
+## Misc Functionality
+
+**point.shortestAngleBetween(angle1, angle2)**  (Static function)
+
+Pass in two angles to get the shortest angle between them.  Does not use an existing point object.  Call as static function.
+
+***
+
+**yourPoint:print()**
+
+Print the x and y coordinates to the console.
+
+***
