@@ -44,12 +44,6 @@ Create a point by dividing two different object's coordinates or by adding two s
 
 ***
 
-**point.newFromDivision(object1, object2)** or **point.newFromDivision(x,y,x,y)**
-
-Create a point by dividing two different object's coordinates or by adding two sets of x,y coordinates.
-
-***
-
 **point.newFromAng(angle)**
 
 Create a normalized point using an angle.
